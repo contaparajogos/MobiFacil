@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serviços | MobiFácil</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="qr.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="logo">💼 MobiFácil</div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="services.html" class="active">Serviços</a>
+    <a href="finance.html">Finanças</a>
+  </nav>
+</header>
+
+<section class="services-list">
+  <h2>Profissionais Disponíveis</h2>
+  <div class="service-card">
+    <h3>Maria Silva — 🧹 Diarista</h3>
+    <p>Limpezas residenciais e comerciais.</p>
+    <button onclick="generateQR('Maria Silva', 120)">Gerar QR R$120</button>
+    <div id="qr-Maria Silva" class="qr"></div>
+  </div>
+
+  <div class="service-card">
+    <h3>João Santos — 🔌 Eletricista</h3>
+    <p>Serviços elétricos gerais e emergenciais.</p>
+    <button onclick="generateQR('João Santos', 150)">Gerar QR R$150</button>
+    <div id="qr-João Santos" class="qr"></div>
+  </div>
+</section>
+</body>
+</html>

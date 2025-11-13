@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="shortcut icon" href="imgs/android-chrome-192x192.png" type="image/x-icon">
+    <link rel="shortcut icon" href="imgs/android-chrome-512x512.png" type="image/x-icon">
+    <link rel="shortcut icon" href="imgs/apple-touch-icon.png" type="image/x-icon">
+    <link rel="shortcut icon" href="imgs/favicon-16x16.png" type="image/x-icon">
+    <link rel="shortcut icon" href="imgs/favicon-32x32.png" type="image/x-icon">
+    <link rel="shortcut icon" href="imgs/favicon.ico" type="image/x-icon">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FazFácil — Conecte, Pague e Gerencie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="qr.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo"><img src="Logoapenas-removebg-preview.png" alt="MobiFácil"></div>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#financas">Finanças</a>
+      <a href="#sobre">Sobre</a>
+      <button class="btn-primary">Baixar App</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Conecte, pague e gerencie tudo num só lugar.</h1>
+      <p>Contrate profissionais locais, pague via QR Code e controle suas finanças com facilidade.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="scrollToSection('servicos')">Explorar Serviços</button>
+        <button class="btn-outline">Sou Profissional</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="logo.png" alt="Ilustração MobiFácil">
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+<section id="servicos" class="services">
+  <h2>Serviços Populares</h2>
+  <div class="grid">
+    <div class="card" data-service="Limpeza">
+      <img src="assets/icons/cleaning.svg" alt="">
+      <h3>Limpeza</h3>
+    </div>
+    <div class="card" data-service="Elétrica">
+      <img src="assets/icons/electric.svg" alt="">
+      <h3>Elétrica</h3>
+    </div>
+    <div class="card" data-service="Encanamento">
+      <img src="assets/icons/plumbing.svg" alt="">
+      <h3>Encanamento</h3>
+    </div>
+    <div class="card" data-service="Aulas">
+      <img src="assets/icons/teaching.svg" alt="">
+      <h3>Aulas</h3>
+    </div>
+    <div class="card" data-service="Jardinagem">
+      <img src="assets/icons/gardening.svg" alt="">
+      <h3>Jardinagem</h3>
+    </div>
+  </div>
+</section>
+
+<!-- QR CODE -->
+<section class="qr-section">
+  <div>
+    <h2>Pague em segundos com QR Code</h2>
+    <p>Escaneie, confirme e pronto! Seu pagamento cai na hora, sem burocracia.</p>
+    <button id="btn-qr" class="btn-primary">Gerar QR Simulado</button>
+    <div id="qr-display" class="qr-display"></div>
+  </div>
+</section>
+
+
+<!-- PROFISSIONAIS -->
+<section id="profissionais" class="professionals">
+  <h2>Profissionais próximos</h2>
+  <div id="pro-list"></div>
+</section>
+        <section id="profissionais" class="professionals">
+  <h2>ATIVE A LOCALIZAÇÃO DO SEU DISPOSITIVO</h2>
+  <p id="loc-warning">Para encontrar profissionais próximos, por favor, ative a localização no seu dispositivo.</p>
+  <div id="pro-list"></div>
+</section>
+
+
+
+  <!-- FINANCE -->
+  <section id="financas" class="finance">
+    <h2>Controle Financeiro Inteligente</h2>
+    <div class="finance-grid">
+      <div class="box">
+        <h3>Saldo Atual</h3>
+        <p class="saldo">R$ 00,00</p>
+      </div>
+      <div class="box">
+        <h3>Serviços Contratados</h3>
+        <ul>
+          <li>🔌 Elétrica - R$150</li>
+          <li>🧹 Limpeza - R$120</li>
+          <li>📚 Aula - R$80</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+ <!-- SOBRE -->
+<section id="sobre" class="about">
+  <h2>Sobre o FazFácil</h2>
+  <div class="slider">
+    <div class="slide active">
+      <img src="" alt="Missão FazFácil">
+      <h3>Missão</h3>
+      <p>Unir praticidade, segurança e tecnologia para simplificar o dia a dia de todos.</p>
+    </div>
+    <div class="slide">
+      <img src="" alt="Visão FazFácil">
+      <h3>Visão</h3>
+      <p>Ser a plataforma referência em serviços locais e gestão financeira eficiente.</p>
+    </div>
+    <div class="slide">
+      <img src="" alt="Valores FazFácil">
+      <h3>Valores</h3>
+      <p>Transparência, inovação e empoderamento de profissionais.</p>
+    </div>
+    <div class="slider-controls">
+      <button id="prev">&#10094;</button>
+      <button id="next">&#10095;</button>
+    </div>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="col">
+        <h4>FazFácil</h4>
+        <p>Conecte-se ao futuro dos serviços locais.</p>
+      </div>
+      <div class="col">
+        <h4>Links</h4>
+        <a href="#servicos">Serviços</a><br>
+        <a href="#financas">Finanças</a><br>
+        <a href="#sobre">Sobre</a>
+      </div>
+      <div class="col">
+        <h4>Contato</h4>
+        <p>📧 fazfacil0@gmail.com</p>
+        <p>📱 +55 (31) 98285-4142</p>
+      </div>
+    </div>
+    <p class="footer-copy">© 2025 FazFácil. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finanças | MobiFácil</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="logo">💼 MobiFácil</div>
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="services.html">Serviços</a>
+    <a href="finance.html" class="active">Finanças</a>
+  </nav>
+</header>
+
+<section class="finance">
+  <h2>Painel Financeiro</h2>
+  <div class="balance">
+    <h3>Saldo atual: R$ <span id="saldo">820,00</span></h3>
+  </div>
+
+  <h3>Histórico</h3>
+  <ul id="history">
+    <li>Pagamento - Encanamento - R$150</li>
+    <li>Recebimento - Aula Particular - R$80</li>
+  </ul>
+
+  <h3>Escanear QR para pagar</h3>
+  <input type="file" accept="image/*" onchange="readQR(event)">
+  <p id="qrResult"></p>
+</section>
+</body>
+</html>
